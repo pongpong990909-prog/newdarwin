@@ -1,0 +1,20 @@
+{
+  "name": "ethusdc_return75",
+  "symbol": "ETHUSDC",
+  "manifest": "data/manifests/ETHUSDC_manifest_365d.json",
+  "samples": "data/samples/ETHUSDC_samples_365d.jsonl",
+  "min_decision": "strong",
+  "portfolio": {
+    "max_open_positions": 3,
+    "max_daily_entries": 3,
+    "allocation": 0.75
+  },
+  "blocked_combos": [
+    ["downtrend.mid", "mid", "short"],
+    ["range.mid", "mid", "long"],
+    ["uptrend.low", "mid", "long"],
+    ["range.low", "mid", "long"],
+    ["uptrend.high", "short", "long"],
+    ["uptrend.mid", "short", "long"]
+  ]
+}

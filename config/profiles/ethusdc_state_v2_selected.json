@@ -1,0 +1,29 @@
+{
+  "name": "ethusdc_state_v2_selected",
+  "symbol": "ETHUSDC",
+  "config": "config/ethusdc_state_v2.json",
+  "manifest": "data/experiments/state_v2/manifests/ETHUSDC_manifest_730d.json",
+  "samples": "data/experiments/state_v2/samples/ETHUSDC_samples_730d.jsonl",
+  "min_decision": "strong",
+  "allowed_horizons": ["short"],
+  "min_abs_score": {
+    "short": 0.4
+  },
+  "blocked_combos": [
+    ["uptrend.high.steady", "short", "long"],
+    ["uptrend.mid.strong", "short", "short"]
+  ],
+  "portfolio": {
+    "max_open_positions": 3,
+    "max_daily_entries": 3,
+    "allocation": 1.0
+  },
+  "notes": [
+    "Current selected ETHUSDC no-fee profile.",
+    "Assumes zero trading fee and zero slippage.",
+    "Selected over the high-return profile because it passed 8/8 non-overlapping random validation sets.",
+    "Non-overlapping random validation: 33/45 positive windows, 8/8 positive sets, 14.50% average set return, 3.06% worst set return, 5.14% worst drawdown.",
+    "Anchored confirmation: 20.15% return, 4.43% worst round drawdown, 5/5 positive windows.",
+    "ETHUSDC only."
+  ]
+}

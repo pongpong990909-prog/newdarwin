@@ -1,0 +1,23 @@
+{
+  "name": "ethusdc_state_v2_short_conservative",
+  "symbol": "ETHUSDC",
+  "config": "config/ethusdc_state_v2.json",
+  "manifest": "data/experiments/state_v2/manifests/ETHUSDC_manifest_730d.json",
+  "samples": "data/experiments/state_v2/samples/ETHUSDC_samples_730d.jsonl",
+  "min_decision": "strong",
+  "allowed_horizons": ["short"],
+  "min_abs_score": {
+    "short": 0.4
+  },
+  "portfolio": {
+    "max_open_positions": 3,
+    "max_daily_entries": 3,
+    "allocation": 0.5
+  },
+  "notes": [
+    "ETHUSDC conservative candidate profile.",
+    "Uses state_bucket_components trend, position, trend_strength.",
+    "Anchored 730d ETHUSDC validation: 9.75% return, 2.23% worst drawdown, 5/5 positive windows at 50% allocation.",
+    "ETHUSDC only."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ethusdc_balanced40",
+  "symbol": "ETHUSDC",
+  "manifest": "data/manifests/ETHUSDC_manifest_365d.json",
+  "samples": "data/samples/ETHUSDC_samples_365d.jsonl",
+  "min_decision": "strong",
+  "portfolio": {
+    "max_open_positions": 3,
+    "max_daily_entries": 3,
+    "allocation": 0.4
+  },
+  "blocked_combos": [
+    ["downtrend.mid", "mid", "short"],
+    ["range.mid", "mid", "long"]
+  ]
+}

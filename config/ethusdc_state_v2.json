@@ -1,0 +1,63 @@
+{
+  "system_name": "darwin2-opportunity-analysis",
+  "default_symbol": "ETHUSDC",
+  "horizons": [
+    {
+      "name": "ultra",
+      "label": "ultra",
+      "min_minutes": 15,
+      "max_minutes": 120,
+      "take_profit_pct": 0.006,
+      "stop_loss_pct": 0.006
+    },
+    {
+      "name": "short",
+      "label": "short",
+      "min_minutes": 120,
+      "max_minutes": 1440,
+      "take_profit_pct": 0.015,
+      "stop_loss_pct": 0.015
+    },
+    {
+      "name": "mid",
+      "label": "mid",
+      "min_minutes": 1440,
+      "max_minutes": 10080,
+      "take_profit_pct": 0.04,
+      "stop_loss_pct": 0.04
+    }
+  ],
+  "scoring": {
+    "min_samples": 20,
+    "timeout_penalty": 0.15,
+    "require_positive_direction_edge": true,
+    "opposite_edge_penalty": 1.0,
+    "weak_edge": 0.05,
+    "announce_edge": 0.18,
+    "strong_edge": 0.32
+  },
+  "sample_generation": {
+    "interval": "15m",
+    "warmup_bars": 1920,
+    "min_triggered_signals": 2,
+    "dedup_cooldown_bars": 32,
+    "dedup_price_move": 0.01,
+    "trend_fast_bars": 96,
+    "trend_slow_bars": 384,
+    "trend_steady_spread": 0.012,
+    "trend_strong_spread": 0.025,
+    "state_bucket_components": ["trend", "position", "trend_strength"],
+    "position_window_bars": 1920,
+    "position_low_threshold": 0.2,
+    "position_high_threshold": 0.8,
+    "swing_window_bars": 96,
+    "volume_window_bars": 96,
+    "volume_expand_ratio": 1.5,
+    "volume_contract_ratio": 0.7,
+    "volume_persist_window": 3,
+    "volume_persist_min_hits": 2,
+    "rsi_period": 14,
+    "rsi_oversold": 30,
+    "rsi_overbought": 70
+  }
+}

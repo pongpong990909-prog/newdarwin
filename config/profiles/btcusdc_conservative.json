@@ -1,0 +1,18 @@
+{
+  "name": "btcusdc_conservative",
+  "symbol": "BTCUSDC",
+  "manifest": "data/manifests/BTCUSDC_manifest_365d.json",
+  "samples": "data/samples/BTCUSDC_samples_365d.jsonl",
+  "min_decision": "strong",
+  "portfolio": {
+    "max_open_positions": 1,
+    "max_daily_entries": 1,
+    "allocation": 0.25
+  },
+  "blocked_combos": [],
+  "equity_guard": {
+    "drawdown_pct": 2.0,
+    "daily_entries": 1,
+    "cooldown_hours": 48.0
+  }
+}

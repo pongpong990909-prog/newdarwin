@@ -1,0 +1,24 @@
+{
+  "name": "ethusdc_state_v2_short_aggressive",
+  "symbol": "ETHUSDC",
+  "config": "config/ethusdc_state_v2.json",
+  "manifest": "data/experiments/state_v2/manifests/ETHUSDC_manifest_730d.json",
+  "samples": "data/experiments/state_v2/samples/ETHUSDC_samples_730d.jsonl",
+  "min_decision": "strong",
+  "allowed_horizons": ["short"],
+  "min_abs_score": {
+    "short": 0.35
+  },
+  "portfolio": {
+    "max_open_positions": 3,
+    "max_daily_entries": 3,
+    "allocation": 1.0
+  },
+  "notes": [
+    "ETHUSDC aggressive candidate profile.",
+    "Uses state_bucket_components trend, position, trend_strength.",
+    "Anchored 730d ETHUSDC validation: 34.12% return, 6.29% worst drawdown, 4/5 positive windows at 100% allocation.",
+    "Higher return than main profile, but not all validation windows were positive.",
+    "ETHUSDC only."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "ethusdc_state_v2_short_fee_aware",
+  "symbol": "ETHUSDC",
+  "config": "config/ethusdc_state_v2.json",
+  "manifest": "data/experiments/state_v2/manifests/ETHUSDC_manifest_730d.json",
+  "samples": "data/experiments/state_v2/samples/ETHUSDC_samples_730d.jsonl",
+  "min_decision": "strong",
+  "allowed_horizons": ["short"],
+  "min_abs_score": {
+    "short": 0.4
+  },
+  "portfolio": {
+    "max_open_positions": 3,
+    "max_daily_entries": 3,
+    "allocation": 1.0,
+    "round_trip_fee_pct": 0.1
+  },
+  "equity_guard": {
+    "drawdown_pct": 6.0,
+    "daily_entries": 0,
+    "cooldown_hours": 120.0
+  },
+  "notes": [
+    "ETHUSDC fee-aware short-horizon candidate profile.",
+    "Assumes 0.1% full round-trip fee and zero slippage.",
+    "Uses score >= 0.4 to reduce fee-sensitive low-edge trades.",
+    "Pauses new entries after a 6% high-watermark drawdown for 120 hours.",
+    "Anchored 730d validation with fee: 14.54% return, 4.72% worst round drawdown, 4/5 positive windows.",
+    "Random-period validation with fee: 50/60 positive windows, 3.16% average return, -5.15% worst return, 6.46% worst drawdown.",
+    "ETHUSDC only."
+  ]
+}
